@@ -35,7 +35,7 @@ export const Home = () => {
       <NavBar onHome={true} className="mt-5 mb-2 mb-sm-5" />
 
       <div className="title-base-wrapper w-100">
-        <img src="/assets/home/sunset-base.gif" className="w-100 pixelated-icon mt-md-9" alt="" />
+        <img src="/assets/home/sunset-base.gif" className="w-100 pixelated-image mt-md-9" alt="" />
       </div>
 
       <section id="work" className="w-100 pt-9">
